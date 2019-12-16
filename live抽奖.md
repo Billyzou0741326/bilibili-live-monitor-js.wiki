@@ -21,6 +21,26 @@ Method: **POST**
 | csrf_token  |         cookie之一     |
 
 
+### 舰长返回值
+```json
+{
+    "code": 0,
+    "data": {
+        "id": 1764718,
+        "award_id": 0,
+        "award_type": 0,
+        "award_num": 5,
+        "award_image": "http://i0.hdslb.com/bfs/live/bbe74fe3adad5b6fb2936ecb78be7827f35a7fa4.png",
+        "award_name": "粉丝勋章亲密度",
+        "award_text": "粉丝勋章亲密度+5（当前佩戴）",
+        "award_ex_time": 0
+    },
+    "message": "ok",
+    "msg": "ok"
+}
+```
+
+
 
 ## 模仿直播间历史记录
 
