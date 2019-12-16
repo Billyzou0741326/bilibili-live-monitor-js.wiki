@@ -22,3 +22,25 @@ Method: **GET**
     }
 }
 ```
+
+
+## 银瓜子领取
+
+Method: **GET**  
+<https://api.live.bilibili.com/lottery/v1/SilverBox/getAward>
+
+| key           | value |
+|---------------|--|
+| access_key	|  |
+| actionKey	| appkey |
+| appKey	| 1d8b6e7d45233436 |
+| build		| 5511400 |
+| channel	| bili |
+| device	| android |
+| mobi_app	| android |
+| platform	| android |
+| statistics	|  |
+| time_end	|  |
+| time_start	|  |
+| ts		|  |
+| sign		|  |
