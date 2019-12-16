@@ -136,6 +136,299 @@
 |     t      |        时间值        |
 |  room_id   |        房间号        |
 
+```json
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "list": [
+            {
+                "bag_id": 161154035,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 144,
+                "gift_type": 0,
+                "expire_at": 1577116800,
+                "corner_mark": "7天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 144,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 162998549,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 3700,
+                "gift_type": 0,
+                "expire_at": 1578412800,
+                "corner_mark": "22天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 3700,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163114592,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 6600,
+                "gift_type": 0,
+                "expire_at": 1578499200,
+                "corner_mark": "23天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 6600,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163224596,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 7600,
+                "gift_type": 0,
+                "expire_at": 1578585600,
+                "corner_mark": "24天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 7600,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163332454,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 5000,
+                "gift_type": 0,
+                "expire_at": 1578672000,
+                "corner_mark": "25天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 5000,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163441413,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 10600,
+                "gift_type": 0,
+                "expire_at": 1578758400,
+                "corner_mark": "26天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 10600,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163563488,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 32600,
+                "gift_type": 0,
+                "expire_at": 1578844800,
+                "corner_mark": "27天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 32600,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163712750,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 3800,
+                "gift_type": 0,
+                "expire_at": 1578931200,
+                "corner_mark": "28天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 3800,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163805625,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 2700,
+                "gift_type": 0,
+                "expire_at": 1579017600,
+                "corner_mark": "29天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 2700,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            },
+            {
+                "bag_id": 163938851,
+                "gift_id": 1,
+                "gift_name": "辣条",
+                "gift_num": 112,
+                "gift_type": 0,
+                "expire_at": 1579104000,
+                "corner_mark": "30天",
+                "corner_color": "",
+                "count_map": [
+                    {
+                        "num": 1,
+                        "text": ""
+                    },
+                    {
+                        "num": 112,
+                        "text": "全部"
+                    }
+                ],
+                "bind_roomid": 0,
+                "bind_room_text": "",
+                "type": 1,
+                "card_image": "",
+                "card_gif": "",
+                "card_id": 0,
+                "card_record_id": 0,
+                "is_show_send": false
+            }
+        ],
+        "time": 0
+    }
+}
+```
+
 
 # 双端 (POST)
 
