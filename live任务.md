@@ -445,11 +445,11 @@ Method: **POST**
 
 |    name    |         ps          |
 |------------|---------------------|
-|   task_id  |  doubly_watch_task  |
+|   task_id  |  double_watch_task  |
 |    csrf    |                     |
 | csrf_token |                     |
 
-```json
+```jsone
 {
     "code": 0,
     "msg": "success",
