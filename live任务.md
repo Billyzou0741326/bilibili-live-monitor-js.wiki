@@ -12,7 +12,7 @@ Method: **GET**
 <http://api.live.bilibili.com/i/api/taskInfo>
 
 ### 返回值
-```json
+```javascript
 {
     "code": 0,
     "msg": "ok",
@@ -145,7 +145,7 @@ Method: **GET**
 |     t      |        时间值        |
 |  room_id   |        房间号        |
 
-```json
+```javascript
 {
     "code": 0,
     "message": "0",
@@ -449,7 +449,7 @@ Method: **POST**
 |    csrf    |                     |
 | csrf_token |                     |
 
-```jsone
+```javascript
 {
     "code": 0,
     "msg": "success",
