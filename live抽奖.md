@@ -21,6 +21,25 @@ Method: **POST**
 | csrf_token  |         cookie之一     |
 
 
+### 小电视返回值
+```json
+{
+    "code": 0,
+    "data": {
+        "id": 583954,
+        "award_id": 1,
+        "award_type": 0,
+        "award_num": 1,
+        "award_image": "http://i0.hdslb.com/bfs/live/da6656add2b14a93ed9eb55de55d0fd19f0fc7f6.png",
+        "award_name": "辣条",
+        "award_text": "",
+        "award_ex_time": 1579104000
+    },
+    "message": "",
+    "msg": ""
+}
+```
+
 ### 舰长返回值
 ```json
 {
