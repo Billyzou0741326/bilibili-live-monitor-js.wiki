@@ -1,7 +1,12 @@
-## 小电视参与 (POST)
+# 目录
+- [抽奖参与](#小电视参与)
+- [访问历史](#模仿直播间历史记录)
+
+## 小电视参与
 ## 舰长参与
 ## pk参与
-
+  
+Method: **POST**   
 <https://api.live.bilibili.com/xlive/lottery-interface/v5/smalltv/join>   
 <https://api.live.bilibili.com/xlive/lottery-interface/v3/guard/join>   
 <https://api.live.bilibili.com/xlive/lottery-interface/v2/pk/join>  
@@ -17,8 +22,9 @@
 
 
 
-## 模仿直播间历史记录 (POST)
+## 模仿直播间历史记录
 
+Method: **POST**  
 <https://api.live.bilibili.com/room/v1/Room/room_entry_action>
 
 |    name     |           ps          |
