@@ -126,6 +126,7 @@
 |    csrf     |         cookie之一     |
 | csrf_token  |         cookie之一     |
 
+
 # 辣条包 (GET)
 
 <https://api.live.bilibili.com/xlive/web-room/v1/gift/bag_list>
@@ -146,6 +147,16 @@
 |    csrf    |                     |
 | csrf_token |                     |
 
+```json
+{
+    "code": 0,
+    "msg": "success",
+    "message": "success",
+    "data": {
+        "giftlist": []
+    }
+}
+```
 
 # 绘马 (GET)
 
