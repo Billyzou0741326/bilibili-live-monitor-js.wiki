@@ -4,7 +4,7 @@
 - [心跳](#心跳)
 - [包裹](#辣条包)
 
-# 直播任务(#直播任务) (GET)
+# 直播任务 (GET)
 
 <http://api.live.bilibili.com/i/api/taskInfo>
 
