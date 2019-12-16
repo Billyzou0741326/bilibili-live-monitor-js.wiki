@@ -40,6 +40,25 @@ Method: **POST**
 }
 ```
 
+### pk返回值
+```json
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "id": 629060,
+        "award_id": 1,
+        "award_type": 0,
+        "award_num": 1,
+        "award_image": "https://i0.hdslb.com/bfs/live/da6656add2b14a93ed9eb55de55d0fd19f0fc7f6.png",
+        "award_name": "",
+        "award_text": "辣条X1",
+        "award_ex_time": 1577116800
+    }
+}
+```
+
 
 
 ## 模仿直播间历史记录
