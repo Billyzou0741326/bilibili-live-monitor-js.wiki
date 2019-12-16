@@ -6,7 +6,7 @@
 
 # 直播任务
 
-GET  
+Method: **GET**  
 <http://api.live.bilibili.com/i/api/taskInfo>
 
 ### 返回值
@@ -118,13 +118,13 @@ GET
 ```
 
 
-# 直播签到 (GET)
-
+# 直播签到
+Method: **GET**  
 <https://api.live.bilibili.com/sign/doSign>
 
 
-# 心跳 (POST)
-
+# 心跳
+Method: **POST**  
 <https://api.live.bilibili.com/User/userOnlineHeart>
 
 |    name     |           ps          |
@@ -134,8 +134,8 @@ GET
 | csrf_token  |         cookie之一     |
 
 
-# 辣条包 (GET)
-
+# 辣条包
+Method: **GET**  
 <https://api.live.bilibili.com/xlive/web-room/v1/gift/bag_list>
 
 |    name    |         ps          |
@@ -437,8 +437,8 @@ GET
 ```
 
 
-# 双端 (POST)
-
+# 双端
+Method: **POST**  
 <http://api.live.bilibili.com/activity/v1/task/receive_award>
 
 |    name    |         ps          |
@@ -458,7 +458,7 @@ GET
 }
 ```
 
-# 绘马 (GET)
-
+# 绘马
+Method: **GET**  
 <http://api.live.bilibili.com/lottery/v1/Ema/index>
 
