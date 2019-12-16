@@ -44,3 +44,16 @@ Method: **GET**
 | time_start	|  |
 | ts		|  |
 | sign		|  |
+
+```json
+{
+	"code": 0,
+	"msg": "ok",
+	"message": "ok",
+	"data": {
+		"silver": "1784648",
+		"awardSilver": 80,
+		"isEnd": 0
+	}
+}
+```
