@@ -1,5 +1,6 @@
 # 目录
 - [抽奖参与](#小电视参与)
+- [风暴参与](#节奏风暴参与)
 - [访问历史](#模仿直播间历史记录)
 
 ## 小电视参与
@@ -99,6 +100,28 @@ Method: **POST**
 风暴返回值
 ```javascript
 // 成功
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "gift_id": 39,
+        "title": "节奏风暴",
+        "content": "<p>你是前 98 位跟风大师<br />恭喜你获得一个亿圆(7天有效期)</p>",
+        "mobile_content": "你是前 98 位跟风大师",
+        "gift_img": "http://static.hdslb.com/live-static/live-room/images/gift-section/gift-6.png?2017011901",
+        "gift_num": 1,
+        "gift_name": "亿圆"
+    }
+}
+```
+```javascript
+// 暂未成功
+{
+    "code": 400,
+    "msg": "你错过了奖励，下次要更快一点哦~"
+}
+```
 
 
 
