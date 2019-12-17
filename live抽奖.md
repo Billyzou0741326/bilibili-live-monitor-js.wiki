@@ -85,6 +85,7 @@ Method: **POST**
 Method: **POST**  
 <https://api.live.bilibili.com/xlive/lottery-interface/v1/storm/Join>
 
+| namd              | ps                    |
 |-------------------|-----------------------|
 | id                | 抽奖号                |
 | color             | 弹幕颜色 (0xFFFFFF)   |
