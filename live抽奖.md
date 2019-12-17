@@ -79,6 +79,28 @@ Method: **POST**
 ```
 
 
+## 节奏风暴参与
+
+Method: **POST**  
+<https://api.live.bilibili.com/xlive/lottery-interface/v1/storm/Join>
+
+| name              | ps            |
+|-------------------|---------------|
+| id                | 抽奖号        |
+| color             | 弹幕颜色      |
+| captcha_token     |               |
+| captcha_phrase    |               |
+| roomid            | 房间号        |
+| csrf_token        | cookies之一   |
+| csrf              | cookies之一   |
+| visit_id          |               |
+
+
+风暴返回值
+```javascript
+// 成功
+
+
 
 ## 模仿直播间历史记录
 
