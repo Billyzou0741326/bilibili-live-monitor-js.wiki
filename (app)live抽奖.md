@@ -1,3 +1,22 @@
+
+# 目录
+- [高能参与](#小电视参与)
+- [大乱斗参与](#pk参与)
+
+### Common项
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| appkey        | 1d8b6e7d45233436          |
+| build         | 5511400                   |
+| channel       | bili                      |
+| mobi_app      | android                   |
+| platform      | android                   |
+| statistics    |                           |
+| ts            | 1576xxxxxx                |
+| sign          |                           |
+
 ## 小电视参与
 
 | name          | item                                                                          |
@@ -12,18 +31,10 @@
 |---------------|---------------------------|
 | access_key    |                           |
 | actionKey     | appkey                    |
-| appkey        | 1d8b6e7d45233436          |
-| build         | 5511400                   |
-| channel       | bili                      |
 | device        | android                   |
-| mobi_app      | android                   |
-| platform      | android                   |
 | raffleId      | 586324                    |
 | roomid        | 21585840                  |
-| statistics    |                           |
-| ts            | 1576702790                |
 | type          | small_tv                  |
-| sign          |                           |
 
 ### JSON返回值
 ```javascript
@@ -47,5 +58,44 @@
     },
     "message": "",
     "msg": ""
+}
+```
+
+
+## pk参与
+
+| name          | item                                                                          |
+|---------------|-------------------------------------------------------------------------------|
+| url           | <https://api.live.bilibili.com/xlive/lottery-interface/v1/pk/join>            |
+| host          | api.live.bilibili.com                                                         |
+| path          | /xlive/lottery-interface/v1/pk/join                                           |
+| method        | POST                                                                          |
+| Content-Type  | application/x-www-form-urlencoded                                             |
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| actionKey     | appkey                    |
+| device        | android                   |
+| id            | 638283                    |
+| roomid        | 6615406                   |
+
+
+### JSON返回值
+```javascript
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "id": 638283,
+        "gift_type": 0,
+        "award_id": "1",
+        "award_text": "辣条X1",
+        "award_image": "https://i0.hdslb.com/bfs/live/da6656add2b14a93ed9eb55de55d0fd19f0fc7f6.png",
+        "award_num": 1,
+        "title": "大乱斗获胜抽奖",
+        "award_ex_time": 1577289600
+    }
 }
 ```
