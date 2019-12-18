@@ -2,6 +2,7 @@
 - [高能参与](#小电视参与)
 - [大乱斗参与](#pk参与)
 - [舰长参与](#舰长参与)
+- [风暴参与](#风暴参与)
 
 ### Common项
 
@@ -152,3 +153,43 @@
     "msg": "ok"
 }
 ```
+
+
+# 风暴参与
+[Top](#目录)
+
+| name          | item                                                                          |
+|---------------|-------------------------------------------------------------------------------|
+| url           | <https://api.live.bilibili.com/xlive/lottery-interface/v1/storm/Join>         |
+| host          | api.live.bilibili.com                                                         |
+| path          | /xlive/lottery-interface/v1/storm/Join                                        |
+| method        | POST                                                                          |
+| Content-Type  | application/x-www-form-urlencoded                                             |
+
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| actionKey     | appkey                    |
+| device        | android                   |
+| id            | 1771447847015             |
+
+
+### JSON返回值
+```javascript
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "gift_id": 39,
+        "title": "节奏风暴",
+        "content": "<p>你是前 98 位跟风大师<br />恭喜你获得一个亿圆(7天有效期)</p>",
+        "mobile_content": "你是前 98 位跟风大师",
+        "gift_img": "http://static.hdslb.com/live-static/live-room/images/gift-section/gift-6.png?2017011901",
+        "gift_num": 1,
+        "gift_name": "亿圆"
+    }
+}
+```
+
