@@ -1,6 +1,6 @@
 # 目录
 - [历史记录模拟](#历史记录)
-- [trace模拟](#live trace)
+- [trace模拟](#livetrace)
 
 
 ### Common项
@@ -47,7 +47,7 @@
 }
 ```
 
-# Live Trace
+# LiveTrace
 [Top](#目录)
 
 | name          | item                                                                              |
