@@ -33,7 +33,7 @@ Method: **GET**
 |---------------|--|
 | access_key	|  |
 | actionKey	| appkey |
-| appKey	| 1d8b6e7d45233436 |
+| appkey	| 1d8b6e7d45233436 |
 | build		| 5511400 |
 | channel	| bili |
 | device	| android |
