@@ -1,7 +1,7 @@
-
 # 目录
 - [高能参与](#小电视参与)
 - [大乱斗参与](#pk参与)
+- [舰长参与](#舰长参与)
 
 ### Common项
 
@@ -97,5 +97,55 @@
         "title": "大乱斗获胜抽奖",
         "award_ex_time": 1577289600
     }
+}
+```
+
+
+## 舰长参与
+
+| name          | item                                                                          |
+|---------------|-------------------------------------------------------------------------------|
+| url           | <https://api.live.bilibili.com/xlive/lottery-interface/v2/Lottery/join>       |
+| host          | api.live.bilibili.com                                                         |
+| path          | /xlive/lottery-interface/v2/Lottery/join                                      |
+| method        | POST                                                                          |
+| Content-Type  | application/x-www-form-urlencoded                                             |
+
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| actionKey     | appkey                    |
+| device        | android                   |
+| id            | 1771465                   |
+| roomid        | 927795                    |
+| type          | guard                     |
+
+
+### JSON返回值
+
+```javascript
+{
+    "code": 0,
+    "data": {
+        "id": 1771465,
+        "type": "guard",
+        "award_id": "1",
+        "award_type": 2,
+        "time": 0,
+        "message": "获得辣条X1（赠送后相当于1点粉丝勋章亲密度）",
+        "from": "叶璇宝塔",
+        "privilege_type": 3,
+        "award_list": [
+            {
+                "name": "获得辣条X1（赠送后相当于1点粉丝勋章亲密度）",
+                "img": "https://i0.hdslb.com/bfs/live/d57afb7c5596359970eb430655c6aef501a268ab.png",
+                "type": 0,
+                "content": ""
+            }
+        ]
+    },
+    "message": "ok",
+    "msg": "ok"
 }
 ```
