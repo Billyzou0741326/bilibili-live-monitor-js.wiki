@@ -1,6 +1,6 @@
 # 目录
 - [历史记录模拟](#历史记录)
-- [trace模拟](#livetrace)
+- [trace模拟](#live trace)
 
 
 ### Common项
