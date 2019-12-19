@@ -114,6 +114,7 @@
 | path          | /xlive/lottery-interface/v2/Lottery/join                                      |
 | method        | POST                                                                          |
 | Content-Type  | application/x-www-form-urlencoded                                             |
+| Cookie        |                                                                               |
 
 
 | key           | value                     |
@@ -165,6 +166,7 @@
 | path          | /xlive/lottery-interface/v1/storm/Join                                        |
 | method        | POST                                                                          |
 | Content-Type  | application/x-www-form-urlencoded                                             |
+| Cookie        |                                                                               |
 
 
 | key           | value                     |
