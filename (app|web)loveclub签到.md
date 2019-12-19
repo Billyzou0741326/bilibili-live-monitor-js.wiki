@@ -111,7 +111,7 @@
 | group_id      |                           |
 | mobi_app      | android                   |
 | platform      | android                   |
-| owner         |                           |
+| owner_id      |                           |
 | statistics    |                           |
 | ts            | 1576xxxxxx                |
 | sign          |                           |
