@@ -16,14 +16,14 @@
     "code": 0,
     "status": true,
     "data": {
-        "login": true,          // 登录
-        "watch_av": true,       // 观看
-        "coins_av": 0,          // 投币
-        "share_av": true,       // 分享
+        "login": true,              // 登录
+        "watch_av": true,           // 观看
+        "coins_av": 0,              // 投币
+        "share_av": true,           // 分享
         "email": true,
         "tel": true,
         "safequestion": true,
-        "identify_card": true,
+        "identify_card": true,      // 实名 (true的话即可web端领取节奏风暴)
         "level_info": {
             "current_level": 5,
             "current_min": 10800,
@@ -33,3 +33,4 @@
     }
 }
 ```
+
