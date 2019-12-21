@@ -38,7 +38,14 @@
     "message": "0",
     "ttl": 1,
     "data": {
-        "storm": null,
+        "storm": {
+            "id": 1778370951759,
+            "num": 100,
+            "time": 77,
+            "content": "前方高能预警，注意这不是演习",
+            "hadJoin": 0,
+            "storm_gif": "http://static.hdslb.com/live-static/live-room/images/gift-section/mobilegift/2/jiezou.gif?2017011901"
+        },
         "guard": [
             {
                 "id": 1778301,
