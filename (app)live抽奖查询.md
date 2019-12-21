@@ -5,7 +5,6 @@
 ### Common项
 | key           | value                     |
 |---------------|---------------------------|
-| actionKey     | appkey                    |
 | appkey        | 1d8b6e7d45233436          |
 | build         | 5511400                   |
 | channel       | bili                      |
@@ -29,6 +28,7 @@
 
 | key           | value                     |
 |---------------|---------------------------|
+| actionKey     | appkey                    |
 | roomid        | 9591764                   |
 
 ### JSON返回值
