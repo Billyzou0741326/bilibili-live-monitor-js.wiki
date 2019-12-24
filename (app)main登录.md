@@ -1,33 +1,34 @@
 # 目录
 
+```javascript
 {
     "ts": 1577224816,
     "code": 0,
     "data": {
         "status": 0,
         "token_info": {
-            "mid": 198896712,
-            "access_token": "7efca75abeeb5cd6fe45deb95cb552c1",
-            "refresh_token": "484b04e00df3d257fd65d971ac0c3ac1",
+            "mid": ,
+            "access_token": "",
+            "refresh_token": "",
             "expires_in": 2592000
         },
         "cookie_info": {
             "cookies": [
                 {
                     "name": "bili_jct",
-                    "value": "1eccaeab78d62ccbc03b7c2776b39c54",
+                    "value": "",
                     "http_only": 0,
                     "expires": 1579816816
                 },
                 {
                     "name": "DedeUserID",
-                    "value": "198896712",
+                    "value": "",
                     "http_only": 0,
                     "expires": 1579816816
                 },
                 {
                     "name": "DedeUserID__ckMd5",
-                    "value": "74cf6f2b3fc0ec78",
+                    "value": "",
                     "http_only": 0,
                     "expires": 1579816816
                 },
@@ -39,7 +40,7 @@
                 },
                 {
                     "name": "SESSDATA",
-                    "value": "c9b31236%2C1579816816%2C6f5546c1",
+                    "value": "",
                     "http_only": 1,
                     "expires": 1579816816
                 }
@@ -59,3 +60,4 @@
         ]
     }
 }
+```
