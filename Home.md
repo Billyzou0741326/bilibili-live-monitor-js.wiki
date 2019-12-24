@@ -25,7 +25,7 @@
 ### 运行方式 (1) - 推荐 [进程管理]
  1. `npm install pm2 -g`            (执行一次就好)
  2. `pm2 start ecosystem.config.js` (以pm2进程管理运行程序, 内置自动重启)
- - `pm2 ls`                             (查看运行状态、基础信息)
+ - `pm2 ls`                             (查看运行状态、基础信息 id和name在此显示)
  - `pm2 restart [id|name]`              (重启id进程)
  - `pm2 stop [id|name]`                 (停止id进程)
  - `pm2 delete [id|name]`               (删除id进程)
