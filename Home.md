@@ -1,6 +1,6 @@
 # bilibili-live-monitor (b站舰长、抽奖监听)
 ![Github](https://img.shields.io/github/license/Billyzou0741326/bilibili-live-raffle-monitor)
-![Github](https://img.shields.io/badge/nodejs-8.6.1-blue)
+![Github](https://img.shields.io/badge/nodejs-10.6.3-blue)
 
 ## Info
  - 运行于本地localhost的JS版b站舰长监听
@@ -39,7 +39,7 @@
  5. `node ./src/main.js --debug`     (显示对debug有帮助的信息(自认为) !刷屏警告)
  6. 运行后可以进浏览器<http://127.0.0.1:9001/guard>查看可领取范围内的舰长 (可能要等会)
 
-### 运行方式 (2) - 不会用命令行可以用这种方法
+### 运行方式 (3) - 不会用命令行可以用这种方法
  1. 右键`run.ps1`, 用powershell运行
 
 ## Config file 设置 (/settings.json)
@@ -58,7 +58,7 @@
 ```
 
 ### Docker
-docker run --publish 8999:8999 <image-name>
+docker run --publish 8999:8999 --publish 9001:9001 <image-name>
 
 ## Bug report
 有问题可以来[Issue](https://github.com/Billyzou0741326/bilibili-live-monitor-js/issues)聊天
