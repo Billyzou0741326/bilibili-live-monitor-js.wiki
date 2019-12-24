@@ -29,7 +29,7 @@
  - `pm2 restart [id|name]`              (重启id进程)
  - `pm2 stop [id|name]`                 (停止id进程)
  - `pm2 delete [id|name]`               (删除id进程)
- - `pm2 logs [id|name] --lines [x]      (显示id进程的x行日志) (ctrl-c退出状态)
+ - `pm2 logs [id|name] --lines [x]`     (显示id进程的x行日志) (ctrl-c退出状态)
 
 ### 运行方式 (2) - 无进程管理与自动重启
  1. 命令行切换到package.json所在的目录
