@@ -99,8 +99,7 @@
 | url           | <https://api.vc.bilibili.com/link_setting/v1/link_setting/sign_in>    |
 | host          | api.vc.bilibili.com                                                   |
 | path          | /link_setting/v1/link_setting/sign_in                                 |
-| method        | POST                                                                  |
-| Content-Type  | application/x-www-form-urlencoded                                     |
+| method        | GET                                                                   |
 
 | key           | value                     |
 |---------------|---------------------------|
