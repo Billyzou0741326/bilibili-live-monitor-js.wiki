@@ -1,9 +1,11 @@
-获取案件
-name	ps
+## 获取案件
+
 url	https://api.bilibili.com/x/credit/jury/caseObtain
-host	api.bilibili.com
+
 method	POST
+
 data	jsonp=jsonp&csrf=
+
 返回
 ```javascript
 {
@@ -16,11 +18,14 @@ data	jsonp=jsonp&csrf=
 }
 ````
 
-案件详情
-name	ps
+## 案件详情
+
 url	https://api.bilibili.com/x/credit/jury/juryCase?jsonp=jsonp&cid=xxxxx&_=
+
 host	api.bilibili.com
+
 method	GET
+
 返回
 ```javascript
 {
@@ -57,10 +62,13 @@ method	GET
     }
 }
 ```
-审批
-name	ps
+## 审批
 url	https://api.bilibili.com/x/credit/jury/vote
+
 host	api.bilibili.com
+
 method	POST
+
 data	jsonp=jsonp&cid=xxxxx&vote=4&content=&likes=&hates=&attr=&csrf=
-vote参数 4=建议删除 1=封禁 2=否绝
+
+`vote参数 4=建议删除 1=封禁 2=否绝`
