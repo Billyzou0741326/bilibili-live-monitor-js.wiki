@@ -3,6 +3,20 @@
 - [兑换](#兑换)
 
 
+### Common项
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| appkey        | 1d8b6e7d45233436          |
+| build         | 5511400                   |
+| channel       | bili                      |
+| mobi_app      | android                   |
+| platform      | android                   |
+| statistics    |                           |
+| ts            | 1576xxxxxx                |
+| sign          |                           |
+
 # 兑换状态
 [Top](#目录)
 
