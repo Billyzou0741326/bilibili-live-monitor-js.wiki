@@ -6,7 +6,14 @@ method	POST
 data	jsonp=jsonp&csrf=
 返回
 ```javascript
-{"code":0,"message":"0","ttl":1,"data":{"id":713397}}
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "id": 713397
+    }
+}
 ````
 
 案件详情
@@ -15,8 +22,41 @@ url	https://api.bilibili.com/x/credit/jury/juryCase?jsonp=jsonp&cid=xxxxx&_=
 host	api.bilibili.com
 method	GET
 返回
-`{"code":0,"message":"0","ttl":1,"data":{"id":713397,"mid":13232640,"status":1,"statusTitle":"封禁7天","originType":1,"reasonType":9,"originContent":"一个小白你不就懵了吗","punishResult":2,"punishTitle":"在评论中发布引战言论","judgeType":0,"originUrl":"https://www.bilibili.com/video/av78610012/#reply2196452692","blockedDays":7,"putTotal":205,"voteRule":154,"voteBreak":42,"voteDelete":221,"startTime":1577320515,"endTime":1577406915,"ctime":1577316278,"mtime":1577323621,"originTitle":"【阴阳师】双鬼吞暴力斗技，猛男看了都落泪","relationId":"2196452692-1-78610012","face":"http://i2.hdslb.com/bfs/face/63720eb10e5b3d9fe9e2d429ab9619d125ae277f.jpg","uname":"大萌神的死忠","vote":2,"case_type":0}}`
-
+```javascript
+{
+    "code": 0,
+    "message": "0",
+    "ttl": 1,
+    "data": {
+        "id": 713397,
+        "mid": 13232640,
+        "status": 1,
+        "statusTitle": "封禁7天",
+        "originType": 1,
+        "reasonType": 9,
+        "originContent": "一个小白你不就懵了吗",
+        "punishResult": 2,
+        "punishTitle": "在评论中发布引战言论",
+        "judgeType": 0,
+        "originUrl": "https://www.bilibili.com/video/av78610012/#reply2196452692",
+        "blockedDays": 7,
+        "putTotal": 205,
+        "voteRule": 154,
+        "voteBreak": 42,
+        "voteDelete": 221,
+        "startTime": 1577320515,
+        "endTime": 1577406915,
+        "ctime": 1577316278,
+        "mtime": 1577323621,
+        "originTitle": "【阴阳师】双鬼吞暴力斗技，猛男看了都落泪",
+        "relationId": "2196452692-1-78610012",
+        "face": "http://i2.hdslb.com/bfs/face/63720eb10e5b3d9fe9e2d429ab9619d125ae277f.jpg",
+        "uname": "大萌神的死忠",
+        "vote": 2,
+        "case_type": 0
+    }
+}
+```
 审批
 name	ps
 url	https://api.bilibili.com/x/credit/jury/vote
