@@ -5,7 +5,9 @@ host	api.bilibili.com
 method	POST
 data	jsonp=jsonp&csrf=
 返回
-`{"code":0,"message":"0","ttl":1,"data":{"id":713397}}`
+```javascript
+{"code":0,"message":"0","ttl":1,"data":{"id":713397}}
+````
 
 案件详情
 name	ps
