@@ -1,12 +1,26 @@
-## 获取案件
+# 目录
+[获取案件](#获取案件)
+[审批](#审批)
 
-url	https://api.bilibili.com/x/credit/jury/caseObtain
 
-method	POST
+# 获取案件
+[Top](#目录)
 
-data	jsonp=jsonp&csrf=
+| name          | ps                                                        |
+|---------------|-----------------------------------------------------------|
+| url           | <https://api.bilibili.com/x/credit/jury/caseObtain>       |
+| host          | api.bilibili.com                                          |
+| path          | /x/credit/jury/caseObtain                                 |
+| method        | POST                                                      |
+| Content-Type  | application/x-www-form-urlencoded                         |
 
-返回
+
+| key           |
+|---------------|
+| jsonp         |
+| csrf          |
+
+### JSON返回
 ```javascript
 {
     "code": 0,
@@ -16,17 +30,25 @@ data	jsonp=jsonp&csrf=
         "id": 713397
     }
 }
-````
+```
 
-## 案件详情
+# 案件详情
+[Top](#目录)
 
-url	https://api.bilibili.com/x/credit/jury/juryCase?jsonp=jsonp&cid=xxxxx&_=
+| name          | ps                                                        |
+|---------------|-----------------------------------------------------------|
+| url           | <https://api.bilibili.com/x/credit/jury/juryCase>         |
+| host          | api.bilibili.com                                          |
+| path          | /x/credit/jury/juryCase                                   |
+| method        | GET                                                       |
 
-host	api.bilibili.com
+| key           |
+|---------------|
+| jsonp         |
+| cid           |
 
-method	GET
 
-返回
+### JSON返回
 ```javascript
 {
     "code": 0,
@@ -62,13 +84,35 @@ method	GET
     }
 }
 ```
-## 审批
-url	https://api.bilibili.com/x/credit/jury/vote
 
-host	api.bilibili.com
 
-method	POST
+# 审批
+[Top](#目录)
 
-data	jsonp=jsonp&cid=xxxxx&vote=4&content=&likes=&hates=&attr=&csrf=
+| name          | ps                                                        |
+|---------------|-----------------------------------------------------------|
+| url           | <https://api.bilibili.com/x/credit/jury/vode>             |
+| host          | api.bilibili.com                                          |
+| path          | /x/credit/jury/vote                                       |
+| method        | POST                                                      |
+| Content-Type  | application/x-www-form-urlencoded                         |
 
-`vote参数 4=建议删除 1=封禁 2=否绝`
+
+url     https://api.bilibili.com/x/credit/jury/vote
+
+host    api.bilibili.com
+
+method  POST
+
+| key           |                                       |
+|---------------|---------------------------------------|
+| jsonp         | jsonp                                 |
+| cid           |                                       |
+| vote          | 1=建议封禁; 2=否决; 4=建议删除        |
+| content       |                                       |
+| likes         |                                       |
+| hates         |                                       |
+| attr          |                                       |
+| csrf          |                                       |
+
+
