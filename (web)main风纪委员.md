@@ -99,12 +99,6 @@
 | Content-Type  | application/x-www-form-urlencoded                         |
 
 
-url     https://api.bilibili.com/x/credit/jury/vote
-
-host    api.bilibili.com
-
-method  POST
-
 | key           |                                       |
 |---------------|---------------------------------------|
 | jsonp         | jsonp                                 |
