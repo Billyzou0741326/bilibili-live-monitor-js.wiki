@@ -1,6 +1,6 @@
 # 元气榜
 | name      | ps                                                                |
-|-----------|===================================================================|
+|-----------|-------------------------------------------------------------------|
 | url       | https://api.live.bilibili.com/rankdb/v1/Rank2018/getWebTop        |
 | host      | api.live.bilibili.com                                             |
 | path      | /rankdb/v1/Rank2018/getWebTop                                     |
