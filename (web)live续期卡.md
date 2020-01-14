@@ -6,7 +6,7 @@
 [Top](#Mailbox)
 
 ### Request
-|               |                                                                       |
+| key           | value                                                                 |
 |---------------|-----------------------------------------------------------------------|
 | url           | http://api.live.bilibili.com/xlive/web-room/v1/propMailbox/list       |
 | host          | api.live.bilibili.com                                                 |
@@ -15,7 +15,7 @@
 
 
 ### Params
-|               |       |
+| key           | value |
 |---------------|-------|
 | page          | 1     |
 | page_size     | 50    |
@@ -47,7 +47,7 @@
 [Top](#Mailbox)
 
 ### Request
-|               |                                                                       |
+| key           | value                                                                 |
 |---------------|-----------------------------------------------------------------------|
 | url           | http://api.live.bilibili.com/xlive/web-room/v1/propMailbox/use        |
 | host          | api.live.bilibili.com                                                 |
@@ -56,7 +56,7 @@
 
 
 ### Params
-|               |           |
+| key           | value     |
 |---------------|-----------|
 | mail_id       | 682459    |
 
