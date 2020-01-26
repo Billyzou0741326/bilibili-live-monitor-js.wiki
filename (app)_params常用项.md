@@ -9,3 +9,7 @@
 | mobi_app      | android                                                           |
 | platform      | android                                                           |
 | statistics    | {"appId":1,"platform":3,"version":"5.53.1","abtest":"507"}        |
+
+| key           | value                                                             |
+|---------------|-------------------------------------------------------------------|
+| User-Agent    | Mozilla/5.0 BiliDroid/5.53.1 (bbcallen@gmail.com)                 |
