@@ -1,16 +1,17 @@
 # 目录
 - [抽奖参与](#小电视参与)
 - [风暴参与](#节奏风暴参与)
+- [天选参与](#天选参与)
 - [访问历史](#模仿直播间历史记录)
 
 ## 小电视参与
 ## 舰长参与
 ## pk参与
-  
-Method: **POST**   
+
+Method: **POST**
 <https://api.live.bilibili.com/xlive/lottery-interface/v5/smalltv/join>   
 <https://api.live.bilibili.com/xlive/lottery-interface/v3/guard/join>   
-<https://api.live.bilibili.com/xlive/lottery-interface/v2/pk/join>  
+<https://api.live.bilibili.com/xlive/lottery-interface/v2/pk/join>   
 
 |    name     |           ps          |
 |-------------|-----------------------|
@@ -82,7 +83,7 @@ Method: **POST**
 
 ## 节奏风暴参与
 
-Method: **POST**  
+Method: **POST**   
 <https://api.live.bilibili.com/xlive/lottery-interface/v1/storm/Join>
 
 | namd              | ps                    |
@@ -125,18 +126,42 @@ Method: **POST**
 ```
 
 
+## 天选参与
+
+Method: **POST**   
+<https://api.live.bilibili.com/xlive/lottery-interface/v1/Anchor/Join>
+
+| namd              | ps                    |
+|-------------------|-----------------------|
+| id                | 抽奖号                |
+| platform          | pc                    |
+| csrf_token        | cookies之一           |
+| csrf              | cookies之一           |
+| visit_id          |                       |
+
+
+
+天选返回值
+```javascript
+// 成功
+{
+    "code": 0,
+    "data": null,
+    "message": "",
+    "msg": ""
+}
+```
+
 
 ## 模仿直播间历史记录
 
-Method: **POST**  
+Method: **POST**   
 <https://api.live.bilibili.com/room/v1/Room/room_entry_action>
 
 |    name     |           ps          |
 |-------------|-----------------------|
-|   room_id   |         房间号         |
-|  platform   |         平台           |
-|   visit_id  |                        |
-|    csrf     |         cookie之一     |
-| csrf_token  |         cookie之一     |
-
-
+|   room_id   |         房间号        |
+|  platform   |         平台          |
+|   visit_id  |                       |
+|    csrf     |         cookie之一    |
+| csrf_token  |         cookie之一    |
