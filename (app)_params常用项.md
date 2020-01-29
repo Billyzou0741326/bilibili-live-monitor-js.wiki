@@ -4,11 +4,11 @@
 |---------------|-------------------------------------------------------------------|
 | appkey        | 1d8b6e7d45233436                                                  |
 | build         | 5531000                                                           |
-| channel       | html5_app_bili                                                    |
+| channel       | bilih5                                                            |
 | device        | android                                                           |
 | mobi_app      | android                                                           |
 | platform      | android                                                           |
-| statistics    | {"appId":1,"platform":3,"version":"5.53.1","abtest":"507"}        |
+| statistics    | {"appId":1,"platform":3,"version":"5.53.1","abtest":""}           |
 
 | key           | value                                                             |
 |---------------|-------------------------------------------------------------------|
