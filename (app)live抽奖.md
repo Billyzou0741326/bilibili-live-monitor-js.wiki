@@ -3,6 +3,7 @@
 - [大乱斗参与](#pk参与)
 - [舰长参与](#舰长参与)
 - [风暴参与](#风暴参与)
+- [天选参与](#天选参与)
 
 ### Common项
 
@@ -195,3 +196,31 @@
 }
 ```
 
+
+# 天选参与
+[Top](#目录)
+
+| name          | item                                                                          |
+|---------------|-------------------------------------------------------------------------------|
+| url           | <https://api.live.bilibili.com/xlive/lottery-interface/v1/Anchor/Join>        |
+| host          | api.live.bilibili.com                                                         |
+| path          | /xlive/lottery-interface/v1/Anchor/Join                                       |
+| method        | POST                                                                          |
+| Content-Type  | application/x-www-form-urlencoded                                             |
+
+| key           | value                     |
+|---------------|---------------------------|
+| access_key    |                           |
+| actionKey     | appkey                    |
+| device        | android                   |
+| id            | 61389                     |
+
+### JSON返回值
+```javascript
+{
+    "code": 0,
+    "message": "",
+    "msg": "",
+    "data": null
+}
+```
