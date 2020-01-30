@@ -8,7 +8,7 @@
 ## 舰长参与
 ## pk参与
 
-Method: **POST**
+Method: **POST**   
 <https://api.live.bilibili.com/xlive/lottery-interface/v5/smalltv/join>   
 <https://api.live.bilibili.com/xlive/lottery-interface/v3/guard/join>   
 <https://api.live.bilibili.com/xlive/lottery-interface/v2/pk/join>   
