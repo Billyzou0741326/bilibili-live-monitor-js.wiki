@@ -18,7 +18,6 @@
 ### data
 | key       | value                                     |
 |-----------|-------------------------------------------|
-| sid       | session id 取自 /api/oauth2/getKey        |
 | username  | 用户名                                    |
 | password  | rsa key 加密过的密码                      |
 
