@@ -3,7 +3,7 @@
 | key           | value                                                             |
 |---------------|-------------------------------------------------------------------|
 | appkey        | 1d8b6e7d45233436                                                  |
-| build         | 5551000                                                           |
+| build         | 5551100                                                           |
 | channel       | bili                                                              |
 | device        | android                                                           |
 | mobi_app      | android                                                           |
