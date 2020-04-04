@@ -2,21 +2,10 @@
 - [主站任务](#主站任务)
 - [主站视频分享](#主站视频分享)
 
-### Common项
-
-| key           | value                     |
-|---------------|---------------------------|
-| access_key    |                           |
-| appkey        | 1d8b6e7d45233436          |
-| build         | 5511400                   |
-| channel       | bili                      |
-| mobi_app      | android                   |
-| platform      | android                   |
-| statistics    |                           |
-| ts            | 1576xxxxxx                |
-| sign          |                           |
-
 # 主站任务
+[Top](#目录)
+
+### Request (Web)
 
 | name          | item                                                                          |
 |---------------|-------------------------------------------------------------------------------|
@@ -25,7 +14,8 @@
 | path          | /home/reward                                                                  |
 | method        | GET                                                                           |
 
-### JSON返回值
+### JSON Response
+
 ```javascript
 {
     "code": 0,
@@ -50,7 +40,10 @@
 ```
 
 # 主站视频分享
+
 [Top](#目录)
+
+### Request (Web)
 
 | name          | item                                                  |
 |---------------|-------------------------------------------------------|
@@ -60,14 +53,17 @@
 | method        | POST                                                  |
 | Content-Type  | application/x-www-form-urlencoded                     |
 
+### Params
+
 | key               | value                         |
 |-------------------|-------------------------------|
-| aid               | 视频id                        |
+| aid               | 视频aid                       |
 | share_channel     | qq                            |
-| share_trace_id    | 32位random ascii text         |
+| share_trace_id    | 32位uuid                      |
 | from              | main.ugc-video-detail.0.0     |
 
-### JSON返回值
+### JSON Response
+
 ```javascript
 {
     "code": 0,

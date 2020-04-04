@@ -1,3 +1,4 @@
+* [主页](Home)
 * 直播区
     * [(app)参数常用项](app-common-params)
     * [(app)抽奖查询](app-live-lottery-check)
@@ -9,7 +10,7 @@
     * [(web)任务](web-live-tasks)
     * [(web)兑换](web-live-exchange)
     * [(web)抽奖参与](web-live-lottery-join)
-    * [(web)天选查询](web-live-anchor-check)
+    * [(web)抽奖查询](web-live-lottery-check)
     * [(web)友爱社管理](web-live-club-management)
     * [(web)续期卡](web-live-extension)
     * [(web)元气榜](web-live-genki-rank)
@@ -17,4 +18,5 @@
     * [(app)登录](app-main-login)
     * [(web)风纪委员](web-main-jury)
     * [(web)视频详情](web-main-video-info)
+    * [(web)视频投币等状态](web-main-video-supported)
     * [(app|web)任务](app-web-main-tasks)

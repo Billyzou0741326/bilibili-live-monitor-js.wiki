@@ -1,8 +1,25 @@
 # 目录
-- [天选](#天选)
+- [高能查询](#高能查询)
+- [天选查询](#天选查询)
 
 
-# 天选
+
+# 高能查询
+[Top](#目录)
+
+| name          | ps                                                                        |
+|---------------|---------------------------------------------------------------------------|
+| url           | <http://api.live.bilibili.com/xlive/lottery-interface/v1/lottery/Check>   |
+| host          | api.live.bilibili.com                                                     |
+| path          | /xlive/lottery-interface/v1/lottery/Check                                 |
+| method        | GET                                                                       |
+
+| key       | value         |
+|-----------|---------------|
+| roomid    | 房间号        |
+
+
+# 天选查询
 [Top](#目录)
 
 | name          | ps                                                                        |
@@ -15,6 +32,8 @@
 | key       | value         |
 |-----------|---------------|
 | roomid    | 房间号        |
+
+### JSON返回值
 
 ```javascript
 {
@@ -53,3 +72,4 @@
     "msg": "ok"
 }
 ```
+

@@ -1,15 +1,27 @@
 # 目录
-- [视频cid](#主站视频详情)
+
+* [视频cid](#主站视频详情)
+
 
 # 主站视频详情
+[Top](#目录)
 
-Method: **GET**  
-<https://api.bilibili.com/x/player/pagelist>
+### Request
 
-| name    | ps       |
-|---------|----------|
-| aid     | 视频id   |
-| jsonp   | 'jsonp'  |
+| name      | value                                                                             |
+|-----------|-----------------------------------------------------------------------------------|
+| url       | <https://api.bilibili.com/x/player/pagelist>                                      |
+| host      | api.live.bilibili.com                                                             |
+| path      | /x/player/pagelist                                                                |
+| method    | GET                                                                               |
+
+### Params
+
+| name          | ps            |
+|---------------|---------------|
+| aid/bvid      | 视频aid/bvid  |
+
+### JSON Response
 
 ```javascript
 {

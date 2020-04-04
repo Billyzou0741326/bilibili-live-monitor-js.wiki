@@ -6,12 +6,21 @@
 - [双端](#双端)
 - [绘马](#绘马)
 
+
 # 直播任务
 
-Method: **GET**  
-<http://api.live.bilibili.com/i/api/taskInfo>
+[Top](#目录)
+
+| name      | value                                                                             |
+|-----------|-----------------------------------------------------------------------------------|
+| url       | <http://api.live.bilibili.com/i/api/taskInfo>                                     |
+| host      | api.live.bilibili.com                                                             |
+| path      | /i/api/taskInfo                                                                   |
+| method    | GET                                                                               |
+
 
 ### 返回值
+
 ```javascript
 {
     "code": 0,
@@ -121,13 +130,26 @@ Method: **GET**
 
 
 # 直播签到
-Method: **GET**  
-<https://api.live.bilibili.com/sign/doSign>
+[Top](#目录)
+
+| name      | value                                                                             |
+|-----------|-----------------------------------------------------------------------------------|
+| url       | <https://api.live.bilibili.com/sign/doSign>                                       |
+| host      | api.live.bilibili.com                                                             |
+| path      | /sign/doSign                                                                      |
+| method    | GET                                                                               |
 
 
 # 心跳
-Method: **POST**  
-<https://api.live.bilibili.com/User/userOnlineHeart>
+[Top](#目录)
+
+| name          | value                                                                             |
+|---------------|-----------------------------------------------------------------------------------|
+| url           | <https://api.live.bilibili.com/User/userOnlineHeart>                              |
+| host          | api.live.bilibili.com                                                             |
+| path          | /User/userOnlineHeart                                                             |
+| method        | POST                                                                              |
+| Content-Type  | application/x-www-form-urlencoded
 
 |    name     |           ps          |
 |-------------|-----------------------|
@@ -137,13 +159,21 @@ Method: **POST**
 
 
 # 辣条包
-Method: **GET**  
-<https://api.live.bilibili.com/xlive/web-room/v1/gift/bag_list>
+[Top](#目录)
+
+| name      | value                                                                             |
+|-----------|-----------------------------------------------------------------------------------|
+| url       | <https://api.live.bilibili.com/xlive/web-room/v1/gift/bag_list>                   |
+| host      | api.live.bilibili.com                                                             |
+| path      | /xlive/web-room/v1/gift/bag_list                                                  |
+| method    | GET                                                                               |
 
 |    name    |         ps          |
 |------------|---------------------|
 |     t      |        时间值        |
 |  room_id   |        房间号        |
+
+### JSON返回值
 
 ```javascript
 {
@@ -244,8 +274,16 @@ Method: **GET**
 
 
 # 双端
-Method: **POST**  
-<http://api.live.bilibili.com/activity/v1/task/receive_award>
+[Top](#目录)
+
+| name          | value                                                                             |
+|---------------|-----------------------------------------------------------------------------------|
+| url           | <http://api.live.bilibili.com/activity/v1/task/receive_award>                     |
+| host          | api.live.bilibili.com                                                             |
+| path          | /activity/v1/task/receive_award                                                   |
+| method        | POST                                                                              |
+| Content-Type  | application/x-www-form-urlencoded
+
 
 |    name    |         ps          |
 |------------|---------------------|
@@ -253,7 +291,9 @@ Method: **POST**
 |    csrf    |                     |
 | csrf_token |                     |
 
+
 ### JSON返回值
+
 ```javascript
 {
     "code": 0,
@@ -266,6 +306,12 @@ Method: **POST**
 ```
 
 # 绘马
-Method: **GET**  
-<http://api.live.bilibili.com/lottery/v1/Ema/index>
+[Top](#目录)
+
+| name          | value                                                                             |
+|---------------|-----------------------------------------------------------------------------------|
+| url           | <http://api.live.bilibili.com/lottery/v1/Ema/index>                               |
+| host          | api.live.bilibili.com                                                             |
+| path          | /lottery/v1/Ema/index                                                             |
+| method        | GET                                                                               |
 
