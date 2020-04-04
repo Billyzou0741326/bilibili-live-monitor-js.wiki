@@ -15,12 +15,12 @@ Method: **POST**
 
 |    name     |           ps          |
 |-------------|-----------------------|
-|    id       |         抽奖号         |
-|   roomid    |         房间号         |
-|    type     |         礼物类别       |
+|    id       |         抽奖号        |
+|   roomid    |         房间号        |
+|    type     |         礼物类别      |
 |   visit_id  |                       |
-|    csrf     |         cookie之一     |
-| csrf_token  |         cookie之一     |
+|    csrf     |         cookie之一    |
+| csrf_token  |         cookie之一    |
 
 
 ### 小电视返回值
